@@ -5,4 +5,4 @@ As of now, this page contains just a small collection of useful links. More cont
 Contents
 --------
 
- - [Resources for handling Diet templates](Resources-for-handling-Diet-templates)
+ - [[Resources for handling Diet templates]]
