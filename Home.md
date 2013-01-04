@@ -6,3 +6,5 @@ Contents
 --------
 
  - [[Resources for handling Diet templates]]
+
+ - [[Setting up Nginx as a reverse proxy]]
