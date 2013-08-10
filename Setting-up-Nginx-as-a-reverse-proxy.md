@@ -3,7 +3,7 @@ To put vibe.d behind an nginx proxy, at least version 1.1.x of nginx is required
 ```
 server {
     listen    80;
-    server_name www.example.com
+    server_name www.example.com;
 
     location / {
         proxy_pass http://localhost:1234;
