@@ -1,4 +1,4 @@
-Create a file called run.sh with the following content
+This is linux only. Create a file called run.sh with the following content
 
     #!/bin/bash
     
