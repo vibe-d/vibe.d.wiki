@@ -10,3 +10,5 @@ Contents
  - [[Setting up Nginx as a reverse proxy]]
 
  - [[Traditional edit-refresh development with Vibe.d]]
+
+ - [[Alternative edit-refresh development with Vibe]]
