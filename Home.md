@@ -13,6 +13,8 @@ Development information
 
  - [[Alternative edit-refresh development with Vibe]]
 
+ - [D binary for edit-refresh development with Vibe.d](https://github.com/kingsleyh/reloaded)
+
 Integrating non-vibe.d I/O
 --------------------------
 
