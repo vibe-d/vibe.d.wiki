@@ -1,7 +1,7 @@
 Online tools
 ------------
 
- - [Automatic HTML to Jade Converter](http://html2jade.aaron-powell.com/)
+ - [Automatic HTML to Jade Converter](http://html2jade.vida.io/)
 
     This can come in very handy when converting an existing sites to diet templates. Note that although the output is a Jade template, it will be 99% compatible to a Diet template and should work with minimal or no changes.
 
