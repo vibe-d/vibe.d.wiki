@@ -29,7 +29,7 @@ Syntax highlighting
         cd ~/.vim/bundle
         [ -e vim-jade ] || git clone https://github.com/digitaltoad/vim-jade
         cd vim-jade/ftdetect
-        grep -q '\*.dt' jade.vim || echo 'autocmd BufNewFile,BufReadPost *.dt set filetype=jade' >> jade.vim
+        grep -q '\*.dt' pug.vim || echo 'autocmd BufNewFile,BufReadPost *.dt set filetype=pug' >> pug.vim
 
     Enjoy colourful diet template files :-)
         
