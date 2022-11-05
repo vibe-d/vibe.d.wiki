@@ -24,7 +24,7 @@ Integrating non-vibe.d I/O
 
  - [Wrapper for std.process.pipeProcess](https://gist.github.com/s-ludwig/8434299)
 
- - [Thrift transport wrapper](https://gist.github.com/klickverbot/539deb163c6b7cf73843)
+ - [Thrift transport wrapper](https://gist.github.com/dnadlinger/539deb163c6b7cf73843)
 
 
 Project Planning
